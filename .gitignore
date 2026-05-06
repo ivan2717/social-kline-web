@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+*.log
+.DS_Store
+.env*.local
+
+# 不忽略 public/data/ —— 让 mock 数据进 git，方便首次启动

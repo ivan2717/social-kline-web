@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --tabular: "tnum" 1, "lnum" 1;
+}
+
+html, body {
+  background: #fafaf7;
+  color: #0f0f0f;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 数字用等宽数字（让涨跌数字对齐看起来像金融终端） */
+.tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: var(--tabular);
+}
+
+/* 网格背景，让首页更像终端 */
+.terminal-grid {
+  background-image:
+    linear-gradient(rgba(0,0,0,0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,0,0,0.02) 1px, transparent 1px);
+  background-size: 40px 40px;
+}

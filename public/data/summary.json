@@ -1,0 +1,73 @@
+{
+  "updated_at": "2026-05-06T07:15:15.004Z",
+  "indicators": [
+    {
+      "code": "AIFEAR",
+      "name": "AI失业焦虑",
+      "current": 84.1,
+      "change_1w": -5.4,
+      "change_1w_pct": -6,
+      "alert": true,
+      "sparkline": [
+        70.1,
+        70.1,
+        74.2,
+        75.8,
+        77.4,
+        78,
+        81,
+        81.8,
+        78.6,
+        80.2,
+        89.5,
+        84.1
+      ]
+    },
+    {
+      "code": "GCI",
+      "name": "全球冲突指数",
+      "current": 78.4,
+      "change_1w": -1.4,
+      "change_1w_pct": -1.8,
+      "alert": true,
+      "sparkline": [
+        71.1,
+        71.3,
+        69.5,
+        68.3,
+        75.9,
+        70.3,
+        72.4,
+        70.9,
+        77.5,
+        74.4,
+        79.8,
+        78.4
+      ]
+    },
+    {
+      "code": "USCN",
+      "name": "中美关系紧张度",
+      "current": 84.2,
+      "change_1w": -2,
+      "change_1w_pct": -2.3,
+      "alert": true,
+      "sparkline": [
+        71.4,
+        74.8,
+        73.6,
+        78.2,
+        79.4,
+        80.7,
+        81.3,
+        82.3,
+        81,
+        85.4,
+        86.2,
+        84.2
+      ]
+    }
+  ],
+  "composite_pressure": 82.2,
+  "alert_count": 3
+}
