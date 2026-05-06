@@ -112,26 +112,29 @@ export default async function IndicatorPage({ params }: PageProps) {
         <section className="mb-6">
           <h2 className="text-sm font-medium mb-2">指标分解</h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
-            {data.components.map(c => (
-              <div key={c.name} className="bg-bg-muted rounded-md p-3">
-                <div className="text-[11px] text-ink-300 mb-1">
-                  {c.name} · {(c.weight * 100).toFixed(0)}%
+            {data.components.map(c => {
+              const hasValue = typeof c.value === 'number' && Number.isFinite(c.value);
+              return (
+                <div key={c.name} className="bg-bg-muted rounded-md p-3">
+                  <div className="text-[11px] text-ink-300 mb-1">
+                    {c.name} · {(c.weight * 100).toFixed(0)}%
+                  </div>
+                  <div className="text-lg font-medium tabular mb-1.5">
+                    {hasValue ? (c.value as number).toFixed(1) : '—'}
+                  </div>
+                  <div className="h-1 bg-bg-card rounded-sm overflow-hidden">
+                    <div
+                      className="h-full"
+                      style={{
+                        width: hasValue ? `${Math.min(100, c.value as number)}%` : '0%',
+                        backgroundColor: colors.stroke,
+                      }}
+                    />
+                  </div>
+                  <div className="text-[10px] text-ink-300 mt-1.5">{c.source}</div>
                 </div>
-                <div className="text-lg font-medium tabular mb-1.5">
-                  {c.value.toFixed(1)}
-                </div>
-                <div className="h-1 bg-bg-card rounded-sm overflow-hidden">
-                  <div
-                    className="h-full"
-                    style={{
-                      width: `${Math.min(100, c.value)}%`,
-                      backgroundColor: colors.stroke,
-                    }}
-                  />
-                </div>
-                <div className="text-[10px] text-ink-300 mt-1.5">{c.source}</div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </section>
       )}

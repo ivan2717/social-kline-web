@@ -9,7 +9,7 @@ export interface DataPoint {
 export interface Component {
   name: string;
   weight: number;
-  value: number;
+  value: number | null;
   source: string;
 }
 
